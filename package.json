@@ -1,0 +1,18 @@
+{
+  "name": "mn-latin-cyrillic",
+  "version": "1.0.0",
+  "description": "Convert Mongolian Latin chat-slang (galig) to Cyrillic and back. Zero dependencies, works in the browser and Node.js.",
+  "type": "module",
+  "main": "./src/engine.js",
+  "types": "./src/engine.d.ts",
+  "exports": { ".": { "types": "./src/engine.d.ts", "default": "./src/engine.js" } },
+  "bin": { "mn-latin-cyrillic": "./src/cli.js" },
+  "files": ["src/", "LICENSE", "README.md"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["mongolian", "cyrillic", "latin", "transliteration", "galig", "converter", "монгол", "кирилл"],
+  "author": "Khuleqsh (https://github.com/Khuleqsh)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/Khuleqsh/Latin-to-Cyrillic-MN.git" },
+  "homepage": "https://github.com/Khuleqsh/Latin-to-Cyrillic-MN#readme",
+  "engines": { "node": ">=18" }
+}
