@@ -173,5 +173,12 @@ vercel dev
 - [ ] PWA болгож суулгах боломж
 
 ---
+## 🤝 Contributing | Хувь нэмэр оруулах
+
+Missing an abbreviation? Add it to `smartDict` in `src/engine.js`, add a test in `test/`, and open a pull request. Шинэ товчлол нэмэх бол `src/engine.js` доторх `smartDict`-д нэмээд pull request илгээгээрэй.
+
+## 📄 License
+
+[MIT](LICENSE)
 
 Made with ♥ by **KhuleqSH**
